@@ -1,0 +1,4 @@
+interface:
+  display_name: "极氪每日薅羊毛"
+  short_description: "通过无线 ADB 灵活执行极氪每日任务、探索活动、领取福利并核实到账"
+  default_prompt: "使用 $zeekr-daily-benefits 连接我的手机，检查今天的极氪任务和活动，把可免费完成和领取的福利尽量做完并汇报。"
